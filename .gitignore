@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.jpg
+*.jpeg
+*.pdf
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+.venv/
+venv/

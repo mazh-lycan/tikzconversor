@@ -1,0 +1,14 @@
+\begin{tikzpicture}
+% Draw two lines
+\draw[gray, thick] (-1,2) -- (2,-4);
+\draw[gray, thick] (-1,-1) -- (2,2);
+
+% Draw and fill a point with label
+\filldraw[black] (0,0) circle (2pt) node[anchor=west]{Intersection};
+
+% Draw a rectangle
+\draw[blue, very thick] (3,0) rectangle (5,2);
+
+% Draw an ellipse
+\fill[red!30] (7,1) ellipse (1.5 and 0.5);
+\end{tikzpicture}
